@@ -9,4 +9,5 @@ Github ID: ThomasMyatt
 **Game description: my game is going to be a space platforming runner game where you are running away from the space station blowing up you will have to collect collectibles and powerups so you can collect more collectibles and achieve an higher score in distance run on each attempt. this game will have its mobile feel with the addiction type gameplay like subway surfaces have so the player always wants to play when they have free time.**
 
 <img width="711" height="722" alt="game wireframe (1)" src="https://github.com/user-attachments/assets/cb7b9461-692a-4279-8294-e03d878e99e8" />
+
 **this is what the game would be like the player sprite in the middle (actor) will be what the players main focus will be on. the background will be what the player would be running on there will be hurdles and objects in the way like in those in platforming games. the pause button will be at the top of the screen in the "red zone" out of the players reach when they play the game furthermore the player would swipe up to jump up and side to jump across.** 
