@@ -11,3 +11,5 @@ Github ID: ThomasMyatt
 <img width="711" height="722" alt="game wireframe (1)" src="https://github.com/user-attachments/assets/cb7b9461-692a-4279-8294-e03d878e99e8" />
 
 **this is what the game would be like the player sprite in the middle (actor) will be what the players main focus will be on. the background will be what the player would be running on there will be hurdles and objects in the way like in those in platforming games. the pause button will be at the top of the screen in the "red zone" out of the players reach when they play the game furthermore the player would swipe up to jump up and side to jump across.** 
+
+**Controls: as the game is targeted towards an mobile audience the game controls would be swipe left and right to move from left to right on the game scene and swipe up to jump on platforms and over objects the game is set to be played in portrait mode so the swipes are the best way to play the game to avoid desitribing the game with on screen buttons like you would if you played in landscape**
