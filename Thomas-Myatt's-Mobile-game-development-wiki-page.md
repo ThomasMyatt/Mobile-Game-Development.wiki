@@ -16,3 +16,5 @@ Github ID: ThomasMyatt
 
 **Fonts: I have used a font on 1001 fonts using the manaspace font to make the score text look more like a space font to fit the theme of the game**
 
+**Art: ive used assets from https://opengameart.org/ (Open Game Art) using these as the art for my background ive used a space background https://opengameart.org/content/space-background-11 to make a space background for my game ive combined that with two planet art assets to give the full space vibe to my mobile game this being https://opengameart.org/content/garnetos-the-red-ringed-planet and https://opengameart.org/content/heliotropos-the-purple-ringed-planet.**
+
