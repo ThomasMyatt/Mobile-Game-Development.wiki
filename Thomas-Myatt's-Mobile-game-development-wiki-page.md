@@ -16,5 +16,16 @@ Github ID: ThomasMyatt
 
 **Fonts: I have used a font on 1001 fonts using the manaspace font to make the score text look more like a space font to fit the theme of the game**
 
-**Art: ive used assets from https://opengameart.org/ (Open Game Art) using these as the art for my background ive used a space background https://opengameart.org/content/space-background-11 to make a space background for my game ive combined that with two planet art assets to give the full space vibe to my mobile game this being https://opengameart.org/content/garnetos-the-red-ringed-planet and https://opengameart.org/content/heliotropos-the-purple-ringed-planet.**
+**Art: ive used assets from https://opengameart.org/ (Open Game Art) using these as the art for my background ive used a space background https://opengameart.org/content/space-background-11 to make a space background for my game ive combined that with two planet art assets to give the full space vibe to my mobile game this being https://opengameart.org/content/garnetos-the-red-ringed-planet and https://opengameart.org/content/heliotropos-the-purple-ringed-planet. furthermore, i have used https://www.pixilart.com/draw to make some assets myself the assets that i have made are an title for the start screen and a collectible I have decided to draw these as the assets weren't hard to make for my game**
+
+**Title art:**
+
+<img width="250" height="250" alt="pixilart-drawing" src="https://github.com/user-attachments/assets/60054481-b5f1-43ad-932c-e3006b35c87c" />
+
+**Space Gems:**
+
+<img width="200" height="100" alt="pixil-frame-0" src="https://github.com/user-attachments/assets/0c42c6e1-3777-4298-8594-926fab360be7" />
+
+
+
 
